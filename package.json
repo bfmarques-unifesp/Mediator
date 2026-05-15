@@ -1,0 +1,26 @@
+{
+  "name": "mediator",
+  "version": "1.0.0",
+  "description": "Aplicacao de chat usando o padrao Mediator",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://bfmarques-unifesp@github.com/bfmarques-unifesp/Mediator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bfmarques-unifesp/Mediator/issues"
+  },
+  "homepage": "https://github.com/bfmarques-unifesp/Mediator#readme",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "typescript": "^6.0.3"
+  }
+}
